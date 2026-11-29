@@ -45,11 +45,11 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyakurup&bg_color=0a0a0a&color=ff2a2a&line=ff2a2a&point=ffffff&area=true&area_color=ff2a2a&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
 </div>
 
-<!-- Snake -->
+<!-- Snake (files live on output branch as snake.svg / snake-dark.svg) -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/github-snake-dark.svg" />
-    <img alt="snake" src="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/snake-dark.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/snake.svg" />
   </picture>
 </div>
 
