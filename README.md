@@ -55,14 +55,6 @@
 
 ---
 
-## 🔴 Currently Shipping
-
-<div align="center">
-  <img src="./assets/shipping.svg" alt="Currently shipping terminal" width="100%" />
-</div>
-
----
-
 ## 🛡️ Live Project Dashboards
 
 <div align="center">
@@ -79,20 +71,6 @@
 
 <div align="center">
   <img src="./assets/builder.svg" alt="Full-stack builder metrics" width="100%" />
-</div>
-
----
-
-## 🚀 Project Deep Dives
-
-<div align="center">
-  <img src="./assets/atsync.svg" alt="atsync-ai status" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/noteforge.svg" alt="NoteForge status" width="100%" />
 </div>
 
 ---
@@ -116,13 +94,6 @@
 
 <div align="center">
   <img src="./assets/skills.svg" alt="Animated skills chart" />
-</div>
-
-<br/>
-
-<!-- Radar / proficiency chart -->
-<div align="center">
-  <img src="./assets/radar.svg" alt="Proficiency radar" width="340" />
 </div>
 
 ---
