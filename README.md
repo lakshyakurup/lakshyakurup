@@ -40,11 +40,6 @@
 - 🛠️ Technical skills across React, Next.js (App Router), TypeScript, Python, Node.js, and SQL/NoSQL databases
 - 📫 Direct contact: **kuruplakshya@icloud.com**
 
-<!-- Activity graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyakurup&bg_color=0a0a0a&color=ff2a2a&line=ff2a2a&point=ffffff&area=true&area_color=ff2a2a&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
-</div>
-
 <!-- Snake (files live on output branch as snake.svg / snake-dark.svg) -->
 <div align="center">
   <picture>
