@@ -55,6 +55,29 @@
 
 ---
 
+## 🛡️ Live Project Dashboards
+
+<!-- ScamShield animated card -->
+<div align="center">
+  <img src="./assets/scamshield.svg" alt="ScamShield live threat detection metrics" width="100%" />
+</div>
+
+<br/>
+
+<!-- Mumbai Local animated card -->
+<div align="center">
+  <img src="./assets/mumbai-local.svg" alt="Mumbai Local Train Delay Tracker live status" width="100%" />
+</div>
+
+<br/>
+
+<!-- Builder metrics card -->
+<div align="center">
+  <img src="./assets/builder.svg" alt="Full-stack builder metrics" width="100%" />
+</div>
+
+---
+
 ## 🛠️ Tech Stack & Capabilities
 
 <div align="center">

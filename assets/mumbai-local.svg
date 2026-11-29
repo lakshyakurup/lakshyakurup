@@ -1,0 +1,43 @@
+<svg width="680" height="240" viewBox="0 0 680 240" xmlns="http://www.w3.org/2000/svg" font-family="Fira Code, monospace">
+  <rect width="680" height="240" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="20" y="28" fill="#2ECC71" font-size="14">$ mumbai-local --delays --lines=C,W,H</text>
+  <text x="20" y="50" fill="#8b949e" font-size="12">Real-time delay dashboard · Central · Western · Harbour</text>
+
+  <!-- Central line -->
+  <text x="20" y="88" fill="#c9d1d9" font-size="13">Central</text>
+  <rect x="120" y="78" width="400" height="14" rx="7" fill="#21262d"/>
+  <rect x="120" y="78" width="0" height="14" rx="7" fill="#e67e22">
+    <animate attributeName="width" values="0;260;180;260;0" keyTimes="0;0.25;0.5;0.75;1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="540" y="90" fill="#e67e22" font-size="13">+12 min</text>
+
+  <!-- Western line -->
+  <text x="20" y="128" fill="#c9d1d9" font-size="13">Western</text>
+  <rect x="120" y="118" width="400" height="14" rx="7" fill="#21262d"/>
+  <rect x="120" y="118" width="0" height="14" rx="7" fill="#2ECC71">
+    <animate attributeName="width" values="0;90;40;90;0" keyTimes="0;0.25;0.5;0.75;1" dur="8s" begin="0.4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="540" y="130" fill="#2ECC71" font-size="13">+3 min</text>
+
+  <!-- Harbour line -->
+  <text x="20" y="168" fill="#c9d1d9" font-size="13">Harbour</text>
+  <rect x="120" y="158" width="400" height="14" rx="7" fill="#21262d"/>
+  <rect x="120" y="158" width="0" height="14" rx="7" fill="#e74c3c">
+    <animate attributeName="width" values="0;320;280;320;0" keyTimes="0;0.25;0.5;0.75;1" dur="8s" begin="0.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="540" y="170" fill="#e74c3c" font-size="13">+18 min</text>
+
+  <!-- Footer status -->
+  <text x="20" y="210" fill="#8b949e" font-size="12">Next update in</text>
+  <text x="140" y="210" fill="#2ECC71" font-size="13">
+    <tspan>
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
+      00:42
+    </tspan>
+  </text>
+  <text x="220" y="210" fill="#8b949e" font-size="12">· Source: public transit feeds + custom parser</text>
+  <circle cx="620" cy="205" r="6" fill="#2ECC71">
+    <animate attributeName="r" values="6;9;6" dur="1.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
