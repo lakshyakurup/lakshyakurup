@@ -1,3 +1,8 @@
+<!-- ✨ NEW: Animated wave header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Lakshya%20Kurup&fontSize=60&animation=fadeIn&fontColor=ffffff" alt="header" />
+</div>
+
 <h1 align="center">Lakshya Kurup</h1>
 
 <p align="center">
@@ -35,6 +40,19 @@
 - 🛠️ Technical skills across React, Next.js (App Router), TypeScript, Python, Node.js, and SQL/NoSQL databases
 - 📫 Direct contact: **kuruplakshya@icloud.com**
 
+<!-- ✨ NEW: Animated activity graph -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyakurup&bg_color=0d1117&color=2ECC71&line=2ECC71&point=ffffff&area=true&area_color=2ECC71&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+</div>
+
+<!-- ✨ NEW: Snake eating contributions (needs .github/workflows/snake.yml to run once) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/github-snake-dark.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/github-snake.svg" />
+  </picture>
+</div>
+
 ---
 
 ## 🛠️ Tech Stack & Capabilities
@@ -56,6 +74,11 @@
 | **Backend & APIs** | Node.js, Express, FastAPI, Python, REST APIs, JSON Parsing, Prompt Engineering, Pydantic |
 | **Cloud & DevOps** | AWS (EC2, S3, ELB), Serverless Architectures, Vercel Deployments, Git/GitHub Actions, Docker |
 | **Data & Systems** | PostgreSQL, Supabase, MongoDB, Pandas, Scikit-learn, C/C++, Embedded C, IoT Hardware |
+
+<!-- ✨ NEW: Animated skills bars -->
+<div align="center">
+  <img src="./assets/skills.svg" alt="Animated skills chart" />
+</div>
 
 ---
 
@@ -111,3 +134,6 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=2000&color=2ECC71&center=true&vCenter=true&width=700&height=50&lines=%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22;%22Simplicity+is+prerequisite+for+reliability.%22;%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22;%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it%27s+bad.%22;%22The+best+way+to+predict+the+future+is+to+invent+it.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22Clean+code+always+looks+like+it+was+written+by+someone+who+cares.%22;%22Software+is+a+great+combination+between+art+and+engineering.%22;%22Any+fool+can+write+code+that+a+computer+can+understand.%22;%22Fix+the+cause%2C+not+the+symptom.%22" alt="Engineering Principles" />
   </a>
 </div>
+
+<!-- ✨ NEW: Animated wave footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
