@@ -1,0 +1,40 @@
+<svg width="680" height="200" viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" font-family="Fira Code, monospace">
+  <rect width="680" height="200" rx="12" fill="#0a0a0a" stroke="#333"/>
+  <text x="20" y="28" fill="#ff2a2a" font-size="14">$ currently-shipping --watch</text>
+  <text x="20" y="52" fill="#888" font-size="12">Active build queue · personal + ScamShield</text>
+
+  <!-- Terminal lines that "type" -->
+  <text x="20" y="90" fill="#ff2a2a" font-size="13">&gt;</text>
+  <text x="40" y="90" fill="#eee" font-size="13">
+    <tspan>atsync-ai</tspan>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.7;1" dur="8s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="20" y="115" fill="#ff2a2a" font-size="13">&gt;</text>
+  <text x="40" y="115" fill="#eee" font-size="13">
+    <tspan>NoteForge</tspan>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.7;1" begin="1.5s" dur="8s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="20" y="140" fill="#ff2a2a" font-size="13">&gt;</text>
+  <text x="40" y="140" fill="#eee" font-size="13">
+    <tspan>ScamShield engine</tspan>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.7;1" begin="3s" dur="8s" repeatCount="indefinite"/>
+  </text>
+
+  <text x="20" y="165" fill="#ff2a2a" font-size="13">&gt;</text>
+  <text x="40" y="165" fill="#eee" font-size="13">
+    <tspan>Mumbai Local Delay Tracker</tspan>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.7;1" begin="4.5s" dur="8s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Blinking cursor -->
+  <rect x="40" y="175" width="10" height="16" fill="#ff2a2a">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="640" cy="30" r="6" fill="#ff2a2a">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="655" y="34" fill="#ff2a2a" font-size="12">LIVE</text>
+</svg>

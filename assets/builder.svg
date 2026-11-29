@@ -1,28 +1,25 @@
 <svg width="680" height="210" viewBox="0 0 680 210" xmlns="http://www.w3.org/2000/svg" font-family="Fira Code, monospace">
-  <rect width="680" height="210" rx="12" fill="#0d1117" stroke="#30363d"/>
-  <text x="20" y="28" fill="#2ECC71" font-size="14">$ builder-metrics --projects=active</text>
-  <text x="20" y="50" fill="#8b949e" font-size="12">Personal full-stack &amp; cloud projects · AWS · Vercel · GitHub Actions</text>
+  <rect width="680" height="210" rx="12" fill="#0a0a0a" stroke="#333"/>
+  <text x="20" y="28" fill="#ff2a2a" font-size="14">$ builder-metrics --projects=active</text>
+  <text x="20" y="50" fill="#888" font-size="12">Personal full-stack &amp; cloud projects · AWS · Vercel · GitHub Actions</text>
 
-  <!-- Mini line chart simulation -->
-  <polyline fill="none" stroke="#2ECC71" stroke-width="2.5" points="40,160 90,140 140,145 190,110 240,125 290,90 340,100 390,70 440,85 490,55 540,65 590,40">
+  <polyline fill="none" stroke="#ff2a2a" stroke-width="2.5" points="40,160 90,140 140,145 190,110 240,125 290,90 340,100 390,70 440,85 490,55 540,65 590,40">
     <animate attributeName="stroke-dasharray" from="0,600" to="600,0" dur="4s" fill="freeze"/>
     <animate attributeName="opacity" values="0.3;1;0.3" dur="6s" begin="4s" repeatCount="indefinite"/>
   </polyline>
 
-  <!-- Glow dots on the line -->
-  <circle cx="590" cy="40" r="4" fill="#2ECC71">
+  <circle cx="590" cy="40" r="4" fill="#ff2a2a">
     <animate attributeName="r" values="4;7;4" dur="1.6s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Side metrics -->
-  <text x="40" y="185" fill="#8b949e" font-size="12">Active deploys</text>
-  <text x="150" y="185" fill="#2ECC71" font-size="16" font-weight="bold">7</text>
+  <text x="40" y="185" fill="#888" font-size="12">Active deploys</text>
+  <text x="150" y="185" fill="#ff2a2a" font-size="16" font-weight="bold">7</text>
 
-  <text x="220" y="185" fill="#8b949e" font-size="12">Uptime (30d)</text>
-  <text x="330" y="185" fill="#2ECC71" font-size="16" font-weight="bold">99.4%</text>
+  <text x="220" y="185" fill="#888" font-size="12">Uptime (30d)</text>
+  <text x="330" y="185" fill="#ff2a2a" font-size="16" font-weight="bold">99.4%</text>
 
-  <text x="430" y="185" fill="#8b949e" font-size="12">PRs merged</text>
-  <text x="530" y="185" fill="#2ECC71" font-size="16" font-weight="bold">48</text>
+  <text x="430" y="185" fill="#888" font-size="12">PRs merged</text>
+  <text x="530" y="185" fill="#ff2a2a" font-size="16" font-weight="bold">48</text>
 
-  <text x="600" y="185" fill="#3498db" font-size="12">AWS</text>
+  <text x="600" y="185" fill="#ff5555" font-size="12">AWS</text>
 </svg>

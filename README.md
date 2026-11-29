@@ -1,6 +1,6 @@
-<!-- ✨ NEW: Animated wave header -->
+<!-- ✨ Animated wave header - black/red theme -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Lakshya%20Kurup&fontSize=60&animation=fadeIn&fontColor=ffffff" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:ff2a2a&height=200&section=header&text=Lakshya%20Kurup&fontSize=60&animation=fadeIn&fontColor=ffffff" alt="header" />
 </div>
 
 <h1 align="center">Lakshya Kurup</h1>
@@ -12,7 +12,7 @@
 <!-- Header Animated Typing -->
 <div align="center">
   <a href="https://github.com/lakshyakurup">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2ECC71&center=true&vCenter=true&width=650&lines=Frontend+%26+Full-Stack+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Python;AWS+Certified+Cloud+Practitioner;Building+full-stack+%26+cloud+projects" alt="Frontend & Full-Stack Developer — React, Next.js, TypeScript, Python" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF2A2A&center=true&vCenter=true&width=650&lines=Frontend+%26+Full-Stack+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Python;AWS+Certified+Cloud+Practitioner;Building+full-stack+%26+cloud+projects" alt="Frontend & Full-Stack Developer — React, Next.js, TypeScript, Python" />
   </a>
 </div>
 
@@ -21,7 +21,7 @@
   <a href="https://x.com/lakshyakurup"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:kuruplakshya@icloud.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://orcid.org/0009-0005-5045-6465"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <img src="https://komarev.com/ghpvc/?username=lakshyakurup&label=Profile%20views&color=2ECC71&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=lakshyakurup&label=Profile%20views&color=ff2a2a&style=for-the-badge" alt="Profile views" />
 </div>
 
 ---
@@ -30,7 +30,7 @@
 
 <div align="center">
   <!-- Animated Mission Statement -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=A9DFBF&center=true&vCenter=true&width=700&lines=Engineering+production-ready+web+apps+%26+AI+tools;Focusing+on+cloud-native+architecture+%26+system+automation;Passionate+about+clean+code%2C+performance%2C+and+UX" alt="Mission Statement" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=FF6666&center=true&vCenter=true&width=700&lines=Engineering+production-ready+web+apps+%26+AI+tools;Focusing+on+cloud-native+architecture+%26+system+automation;Passionate+about+clean+code%2C+performance%2C+and+UX" alt="Mission Statement" />
 </div>
 
 - 🎓 **Computer Science Student** at St. Xavier's College, Mumbai (2025 – 2027)
@@ -40,12 +40,12 @@
 - 🛠️ Technical skills across React, Next.js (App Router), TypeScript, Python, Node.js, and SQL/NoSQL databases
 - 📫 Direct contact: **kuruplakshya@icloud.com**
 
-<!-- ✨ NEW: Animated activity graph -->
+<!-- Activity graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyakurup&bg_color=0d1117&color=2ECC71&line=2ECC71&point=ffffff&area=true&area_color=2ECC71&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lakshyakurup&bg_color=0a0a0a&color=ff2a2a&line=ff2a2a&point=ffffff&area=true&area_color=ff2a2a&hide_border=true&custom_title=Contribution%20Activity" alt="Activity graph" />
 </div>
 
-<!-- ✨ NEW: Snake eating contributions (needs .github/workflows/snake.yml to run once) -->
+<!-- Snake -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lakshyakurup/lakshyakurup/output/github-snake-dark.svg" />
@@ -55,25 +55,44 @@
 
 ---
 
+## 🔴 Currently Shipping
+
+<div align="center">
+  <img src="./assets/shipping.svg" alt="Currently shipping terminal" width="100%" />
+</div>
+
+---
+
 ## 🛡️ Live Project Dashboards
 
-<!-- ScamShield animated card -->
 <div align="center">
   <img src="./assets/scamshield.svg" alt="ScamShield live threat detection metrics" width="100%" />
 </div>
 
 <br/>
 
-<!-- Mumbai Local animated card -->
 <div align="center">
   <img src="./assets/mumbai-local.svg" alt="Mumbai Local Train Delay Tracker live status" width="100%" />
 </div>
 
 <br/>
 
-<!-- Builder metrics card -->
 <div align="center">
   <img src="./assets/builder.svg" alt="Full-stack builder metrics" width="100%" />
+</div>
+
+---
+
+## 🚀 Project Deep Dives
+
+<div align="center">
+  <img src="./assets/atsync.svg" alt="atsync-ai status" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/noteforge.svg" alt="NoteForge status" width="100%" />
 </div>
 
 ---
@@ -81,11 +100,8 @@
 ## 🛠️ Tech Stack & Capabilities
 
 <div align="center">
-  <!-- Languages -->
   <img src="https://skillicons.dev/icons?i=ts,js,python,c,cpp,html,css&theme=dark" alt="TypeScript, JavaScript, Python, C, C++, HTML, CSS" /><br/>
-  <!-- Frameworks & Core Web -->
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi&theme=dark" alt="React, Next.js, Tailwind CSS, Node.js, Express, FastAPI" /><br/>
-  <!-- Cloud, Databases & Tooling -->
   <img src="https://skillicons.dev/icons?i=aws,postgres,mongodb,supabase,docker,git,github,vscode,postman,figma&theme=dark" alt="AWS, PostgreSQL, MongoDB, Supabase, Docker, Git, GitHub, VS Code, Postman, Figma" />
 </div>
 
@@ -98,9 +114,15 @@
 | **Cloud & DevOps** | AWS (EC2, S3, ELB), Serverless Architectures, Vercel Deployments, Git/GitHub Actions, Docker |
 | **Data & Systems** | PostgreSQL, Supabase, MongoDB, Pandas, Scikit-learn, C/C++, Embedded C, IoT Hardware |
 
-<!-- ✨ NEW: Animated skills bars -->
 <div align="center">
   <img src="./assets/skills.svg" alt="Animated skills chart" />
+</div>
+
+<br/>
+
+<!-- Radar / proficiency chart -->
+<div align="center">
+  <img src="./assets/radar.svg" alt="Proficiency radar" width="340" />
 </div>
 
 ---
@@ -108,8 +130,7 @@
 ## 🚀 Featured Projects
 
 <div align="center">
-  <!-- Animated Highlight of Core Projects -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Featured%3A+atsync-ai+%C2%B7+AI+Resume+Intelligence;Featured%3A+NoteForge+%C2%B7+Interactive+AI+Study+Notes;Featured%3A+gitsnap-cli+%C2%B7+Markdown+Prompt+Generator;Featured%3A+ScamShield+%C2%B7+Real-time+Threat+Detection" alt="Featured Highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=FF2A2A&center=true&vCenter=true&width=600&lines=Featured%3A+atsync-ai+%C2%B7+AI+Resume+Intelligence;Featured%3A+NoteForge+%C2%B7+Interactive+AI+Study+Notes;Featured%3A+gitsnap-cli+%C2%B7+Markdown+Prompt+Generator;Featured%3A+ScamShield+%C2%B7+Real-time+Threat+Detection" alt="Featured Highlights" />
 </div>
 
 | Project | Tech Stack | Role / Core Deliverable |
@@ -151,12 +172,12 @@
 
 ---
 
-<!-- Animated 10-Quote Sequence SVG -->
+<!-- Animated quotes -->
 <div align="center">
   <a href="https://github.com/lakshyakurup">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=2000&color=2ECC71&center=true&vCenter=true&width=700&height=50&lines=%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22;%22Simplicity+is+prerequisite+for+reliability.%22;%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22;%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it%27s+bad.%22;%22The+best+way+to+predict+the+future+is+to+invent+it.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22Clean+code+always+looks+like+it+was+written+by+someone+who+cares.%22;%22Software+is+a+great+combination+between+art+and+engineering.%22;%22Any+fool+can+write+code+that+a+computer+can+understand.%22;%22Fix+the+cause%2C+not+the+symptom.%22" alt="Engineering Principles" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=2000&color=FF2A2A&center=true&vCenter=true&width=700&height=50&lines=%22First%2C+solve+the+problem.+Then%2C+write+the+code.%22;%22Simplicity+is+prerequisite+for+reliability.%22;%22Make+it+work%2C+make+it+right%2C+make+it+fast.%22;%22Code+is+like+humor.+When+you+have+to+explain+it%2C+it%27s+bad.%22;%22The+best+way+to+predict+the+future+is+to+invent+it.%22;%22Talk+is+cheap.+Show+me+the+code.%22;%22Clean+code+always+looks+like+it+was+written+by+someone+who+cares.%22;%22Software+is+a+great+combination+between+art+and+engineering.%22;%22Any+fool+can+write+code+that+a+computer+can+understand.%22;%22Fix+the+cause%2C+not+the+symptom.%22" alt="Engineering Principles" />
   </a>
 </div>
 
-<!-- ✨ NEW: Animated wave footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
+<!-- Wave footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,100:ff2a2a&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
